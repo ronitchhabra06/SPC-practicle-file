@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 9
+File Name(s)  : Practical_9.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write a program to evaluate each of the following equations: (i) V = u + at, (ii) S = ut + (1/2)at^2, (iii) T = 2*a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+Concept Used:
+Evaluating algebraic and physics formulas in C requires translating mathematical notation into valid C expressions while respecting operator precedence and associativity. Multiplication must be written explicitly with *, and fractional coefficients like 1/2 must be written as 0.5 (or 1.0/2.0) to prevent integer division from yielding 0. The <math.h> header supplies sqrt() for square roots and pow() for exponentiation.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_9.c -o Practical_9 -lm && ./Practical_9
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 27
+File Name(s)  : Practical_27.c
+--------------------------------------------------------------------------------
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+Structures model real-world composite quantities such as imperial distances having feet and inches. When adding two struct Distance values, feet and inches are summed separately; since 12 inches equal 1 foot, any excess inches (>= 12.0) are normalized by adding (int)(sum.inches / 12) to feet and subtracting multiples of 12 from inches.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_27.c -o Practical_27 && ./Practical_27
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

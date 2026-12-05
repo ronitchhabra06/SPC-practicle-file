@@ -1,0 +1,35 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 1
+File Name(s)  : Practical_1.c
+--------------------------------------------------------------------------------
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program. Understand program structure, preprocessors, and compilation flow.
+
+Concept Used:
+A C program goes through four main compilation stages before execution: Preprocessing (expanding #include and #define directives), Compilation (translating C code to assembly), Assembly (generating object code), and Linking (combining object files with standard libraries such as stdio to produce an executable). GCC (GNU Compiler Collection) via MinGW provides the compiler toolchain on Windows, while an IDE like Code::Blocks or Visual Studio Code provides an editor, project manager, and terminal to compile and run programs. Every standalone C program begins execution at the main() function, uses #include <stdio.h> for standard input/output functions like printf(), and returns 0 to indicate successful execution.
+
+Setup & Compilation Steps:
+Step 1: Install GCC Compiler (MinGW / Code::Blocks) - Download Code::Blocks with MinGW (e.g., codeblocks-20.03mingw-setup.exe) from codeblocks.org, or install MinGW-w64 / MSYS2 and add the bin folder (e.g., C:\MinGW\bin) to the Windows System PATH.
+Step 2: Configure IDE - In Code::Blocks, go to Settings -> Compiler -> select GNU GCC Compiler -> click Set as Default. In Visual Studio Code, install the official Microsoft C/C++ extension and verify 'gcc --version' in the integrated terminal.
+Step 3: Write the Source Code - Create a file named exp01_hello_world.c and enter the C program shown below.
+Step 4: Compile and Run - Compile using 'gcc exp01_hello_world.c -o exp01_hello_world.exe' and execute using '.\exp01_hello_world.exe' (or click Build and Run in Code::Blocks).
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_1.c -o Practical_1 && ./Practical_1
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

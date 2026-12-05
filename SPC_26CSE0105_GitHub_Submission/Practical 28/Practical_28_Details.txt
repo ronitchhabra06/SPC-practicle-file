@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 28
+File Name(s)  : Practical_28.c
+--------------------------------------------------------------------------------
+
+Aim:
+Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+A complex number has the form a + bi, represented in C using a structure containing two float members: real and imag. Structures can be passed to and returned from functions by value. The sum of (a1 + b1*i) and (a2 + b2*i) is (a1 + a2) + (b1 + b2)*i.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_28.c -o Practical_28 && ./Practical_28
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 12
+File Name(s)  : Practical_12.c
+--------------------------------------------------------------------------------
+
+Aim:
+Create a program to check a number is Armstrong or not using for loop.
+
+Concept Used:
+An Armstrong (narcissistic) number of d digits is an integer equal to the sum of its own digits each raised to the power d (for example, 153 = 1^3 + 5^3 + 3^3 = 1 + 125 + 27 = 153, and 9474 = 9^4 + 4^4 + 7^4 + 4^4). Using for loops, we first count the number of digits by repeatedly dividing by 10, then extract each digit using the modulus operator (% 10), raise it to the power of the digit count, accumulate the sum, and compare it with the original number.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_12.c -o Practical_12 && ./Practical_12
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

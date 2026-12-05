@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 11
+File Name(s)  : Practical_11.c
+--------------------------------------------------------------------------------
+
+Aim:
+Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used:
+The while loop is an entry-controlled loop that repeatedly executes its body as long as the condition evaluates to true (non-zero). To compute the sum of the first n natural numbers (1 + 2 + ... + n), an accumulator variable sum is initialized to 0 and a counter i starts at 1. In each iteration while (i <= n), i is added to sum and incremented by 1.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_11.c -o Practical_11 && ./Practical_11
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 13
+File Name(s)  : Practical_13.c
+--------------------------------------------------------------------------------
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+Digits of an integer are extracted from right to left using modulus (% 10) and integer division (/ 10). In each loop iteration, the digit counter is incremented by 1, and the reversed number is updated as reversed = reversed * 10 + digit. Special handling ensures that 0 is counted as 1 digit and negative numbers preserve their sign.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_13.c -o Practical_13 && ./Practical_13
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

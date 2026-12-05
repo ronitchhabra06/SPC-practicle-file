@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 26
+File Name(s)  : Practical_26.c
+--------------------------------------------------------------------------------
+
+Aim:
+Implement a structure for student details. Store multiple students in an array, and display their information.
+
+Concept Used:
+A structure (struct) is a user-defined composite data type that groups variables of different data types under a single name (e.g., rollNo, name, marks). An array of structures (struct Student s[n]) stores multiple student records contiguously, with individual fields accessed using the dot operator (s[i].name, s[i].marks).
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_26.c -o Practical_26 && ./Practical_26
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

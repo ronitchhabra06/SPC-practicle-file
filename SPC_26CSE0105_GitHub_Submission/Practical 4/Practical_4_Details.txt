@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 4
+File Name(s)  : Practical_4.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+Standard input and output in C are handled by scanf(), fgets(), and printf() declared in <stdio.h>. Format specifiers define how data is read and displayed: %s for strings, %d for integers, and %f for floating-point numbers. Field width and precision modifiers (such as %.2f and %-15s) align columns and round decimal values for clean, tabular output. The address-of operator (&) passes variable memory addresses to scanf().
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_4.c -o Practical_4 && ./Practical_4
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

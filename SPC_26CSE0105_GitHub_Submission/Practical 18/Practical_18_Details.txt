@@ -1,0 +1,31 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 18
+File Name(s)  : Practical_18_Part1.c, Practical_18_Part2.c, Practical_18_Part3.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concept Used:
+Loops can be controlled both by standard termination conditions and by jump statements. The break statement immediately exits the enclosing loop; continue skips the remaining statements in the current iteration and jumps to the next iteration; goto transfers execution unconditionally to a named label within the same function (used sparingly, e.g., for early exit from nested logic).
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_18_Part1.c -o Practical_18_Part1 && ./Practical_18_Part1
+  gcc Practical_18_Part2.c -o Practical_18_Part2 && ./Practical_18_Part2
+  gcc Practical_18_Part3.c -o Practical_18_Part3 && ./Practical_18_Part3
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

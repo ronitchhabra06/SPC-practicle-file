@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 24
+File Name(s)  : Practical_24.c
+--------------------------------------------------------------------------------
+
+Aim:
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays.
+
+Concept Used:
+Matrix multiplication of Matrix A (dimensions r1 x c1) and Matrix B (dimensions r2 x c2) is valid only when c1 == r2. The resulting Matrix C has dimensions r1 x c2, where each element C[i][j] is the dot product of row i of A and column j of B: C[i][j] = sum over k=0..c1-1 of A[i][k] * B[k][j]. This requires three nested for loops.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_24.c -o Practical_24 && ./Practical_24
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

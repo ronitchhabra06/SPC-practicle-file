@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 30
+File Name(s)  : Practical_30.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concept Used:
+Strings in C are null-terminated character arrays ('\0'). The <string.h> library provides standard string-handling functions: strlen() returns string length, strcpy() copies one string into another, strcat() appends a source string to a destination string, and strcmp() compares two strings lexicographically (returning 0 if equal). strrev() reverses a string in place on Windows/MinGW (with a portable fallback included for strict POSIX/Linux GCC compatibility). A do-while loop with switch-case drives the interactive menu.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_30.c -o Practical_30 && ./Practical_30
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

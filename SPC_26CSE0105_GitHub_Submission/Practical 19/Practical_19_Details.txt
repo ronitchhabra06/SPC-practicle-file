@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 19
+File Name(s)  : Practical_19.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write a program to display prime numbers between intervals using a function.
+
+Concept Used:
+Modular programming breaks a problem into reusable user-defined functions. A prime number is an integer greater than 1 that has no positive divisors other than 1 and itself. By defining a helper function int isPrime(int num) that checks divisibility from 2 up to sqrt(num) (i.e., i * i <= num), main() can cleanly iterate over the user-specified interval [low, high] and print all primes.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_19.c -o Practical_19 && ./Practical_19
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

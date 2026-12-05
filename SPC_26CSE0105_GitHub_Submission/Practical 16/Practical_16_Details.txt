@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 16
+File Name(s)  : Practical_16.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write a program to print the following patterns: (a) Left-aligned right-angled star triangle (6 rows), and (b) Right-aligned right-angled star triangle (6 rows).
+
+Concept Used:
+Pattern printing uses nested loops where the outer loop controls the row index (i from 1 to rows) and inner loops control leading spaces and printed characters (*) on each row. For a left-aligned triangle, row i prints i stars. For a right-aligned triangle of n rows, row i prints (n - i) spaces followed by i stars, then a newline.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_16.c -o Practical_16 && ./Practical_16
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

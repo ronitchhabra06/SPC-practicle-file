@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 10
+File Name(s)  : Practical_10.c
+--------------------------------------------------------------------------------
+
+Aim:
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+Decision-making statements control program flow based on conditions. An if-else-if ladder tests a sequence of mutually exclusive range conditions (such as mark slabs 90+, 80+, 70+, etc.) from top to bottom. A switch-case statement branches directly on a discrete integral or character expression (like a grade letter 'A', 'B', 'C'). Each case ends with a break statement to prevent fall-through to subsequent cases, and default handles unexpected values.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_10.c -o Practical_10 && ./Practical_10
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

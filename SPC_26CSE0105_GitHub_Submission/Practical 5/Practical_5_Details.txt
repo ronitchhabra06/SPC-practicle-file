@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 5
+File Name(s)  : Practical_5.c
+--------------------------------------------------------------------------------
+
+Aim:
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concept Used:
+Variables are named memory locations that store values of specific data types such as int (integers), float (single-precision decimals), and char (single characters). Constants declared with the const keyword cannot be modified after initialization. Identifiers must begin with a letter or underscore, contain only letters, digits, and underscores, and cannot be C keywords (camelCase or snake_case conventions are standard). Scope determines where a variable is accessible: global variables are accessible throughout the file, local variables exist within their function, and block-scoped variables exist only inside their enclosing { } block.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_5.c -o Practical_5 && ./Practical_5
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 3
+File Name(s)  : Practical_3.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+Preprocessor directives begin with the # symbol and are processed before actual compilation. #include <stdio.h> inserts the standard I/O header file declarations into the program. #define creates symbolic constants (object-like macros, e.g., #define PI 3.14159) and function-like macros (e.g., #define SQUARE(x) ((x) * (x))). Macros perform direct text substitution before compilation. Comments (// and /* ... */) document logic or temporarily disable statements without deleting them.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_3.c -o Practical_3 && ./Practical_3
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

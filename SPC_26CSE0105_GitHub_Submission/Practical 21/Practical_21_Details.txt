@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 21
+File Name(s)  : Practical_21.c
+--------------------------------------------------------------------------------
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+Storage classes in C specify a variable's scope, lifetime (storage duration), default initial value, and storage location: (1) auto is the default for local variables (stack, destroyed when block exits); (2) static preserves a local variable's value across multiple function calls (initialized once to 0); (3) register hints to the compiler to store a frequently accessed local variable in a CPU register (its address cannot be taken with &); (4) extern declares a global variable defined elsewhere in the file or another translation unit so it can be shared across scopes.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_21.c -o Practical_21 && ./Practical_21
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

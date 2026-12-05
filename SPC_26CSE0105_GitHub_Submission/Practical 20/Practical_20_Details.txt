@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 20
+File Name(s)  : Practical_20.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Concept Used:
+Functions in C consist of a prototype (declaration), definition, and function call. Arguments can be passed by value (passing a copy, suitable for factorial() and isPrime()) or by reference using pointers (int *a, int *b, required for swap() so changes persist in the caller). Separating logic into dedicated functions improves readability, testing, and code reuse.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_20.c -o Practical_20 && ./Practical_20
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

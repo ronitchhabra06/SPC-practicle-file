@@ -1,0 +1,29 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 6
+File Name(s)  : Practical_6.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concept Used:
+C provides primitive data types (char, int, float, double) and type modifiers (signed, unsigned, short, long) that adjust storage size and value range. The compile-time sizeof() operator returns the memory size of a data type or variable in bytes (printed using %zu). Standard arithmetic operators (+, -, *, /, %) perform mathematical computations on numeric variables.
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_6.c -o Practical_6 && ./Practical_6
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

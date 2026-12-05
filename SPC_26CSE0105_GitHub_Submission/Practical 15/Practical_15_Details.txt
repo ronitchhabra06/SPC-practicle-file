@@ -1,0 +1,30 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 15
+File Name(s)  : Practical_15_Part1.c, Practical_15_Part2.c
+--------------------------------------------------------------------------------
+
+Aim:
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant, (ii) To check whether a number is positive, negative or zero.
+
+Concept Used:
+The switch-case construct matches an integer or character expression against constant case labels. Multiple case labels can share a single block of code (fall-through grouping), which is ideal for checking all uppercase and lowercase vowels ('a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U'). Since switch requires an integral expression, checking whether a number is positive, negative, or zero can be done by switching on relational expressions such as (num > 0) and nested (num < 0).
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_15_Part1.c -o Practical_15_Part1 && ./Practical_15_Part1
+  gcc Practical_15_Part2.c -o Practical_15_Part2 && ./Practical_15_Part2
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================

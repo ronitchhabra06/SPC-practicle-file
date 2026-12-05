@@ -1,0 +1,30 @@
+================================================================================
+CHITKARA UNIVERSITY, PUNJAB
+Department of Computer Science & Engineering
+================================================================================
+
+Course Name   : Structured Programming Concepts (26CSE0105)
+Batch         : 2026 (B.E. CSE, 1st Semester)
+Student Name  : Ronit Chhabra
+Roll Number   : 2610990692
+Group         : G-10
+Submitted To  : Dr. Sunil Gupta
+
+--------------------------------------------------------------------------------
+Experiment No.: 22
+File Name(s)  : Practical_22_Part1.c, Practical_22_Part2.c
+--------------------------------------------------------------------------------
+
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concept Used:
+A 1D array stores a fixed-size sequential collection of elements of the same type indexed from 0 to n-1, enabling single-pass aggregation for total, average, maximum, and minimum values. A 2D array (matrix) is declared as type arr[rows][cols] and traversed with nested loops. Matrix addition is defined for two matrices of identical dimensions (r x c), where C[i][j] = A[i][j] + B[i][j].
+
+Relevant Details:
+- Language / Compiler : C (GCC / MinGW)
+- Compilation & Run   :
+  gcc Practical_22_Part1.c -o Practical_22_Part1 && ./Practical_22_Part1
+  gcc Practical_22_Part2.c -o Practical_22_Part2 && ./Practical_22_Part2
+- Status              : Completed and verified with output screenshot in the root PDF file.
+================================================================================
